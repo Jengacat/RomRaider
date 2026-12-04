@@ -32,7 +32,6 @@ jobs:
           path: |
             build/dist/*/*.zip
             .github/subuds/DIT_Logger_SUBUDS.xml
-            .github/subuds/RH850_Logger_SUBUDS.xml
       - name: Publish pre-release
         if: github.event_name == 'release'
         shell: bash
@@ -46,5 +45,5 @@ jobs:
           done
           ls -la RomRaider-SUBUDS-*.zip
           sed -e "s/@TAG@/$TAG/g" -e "s/@SHA@/${GITHUB_SHA}/g" .github/subuds/release-notes.md > notes.md
-          gh release upload "$TAG" RomRaider-SUBUDS-*.zip .github/subuds/DIT_Logger_SUBUDS.xml .github/subuds/RH850_Logger_SUBUDS.xml --clobber
+          gh release upload "$TAG" RomRaider-SUBUDS-*.zip .github/subuds/DIT_Logger_SUBUDS.xml --clobber
           gh release edit "$TAG" --prerelease --title "Test build $TAG (Subaru UDS logging)" --notes-file notes.md
