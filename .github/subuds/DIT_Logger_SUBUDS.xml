@@ -9810,7 +9810,7 @@
   <protocol id="RH850" baud="500000" databits="8" stopbits="1" parity="0" connect_timeout="2000" send_timeout="55">
    <transports>
     <transport id="iso15765" name="CAN bus" desc="Subaru UDS RAM logging over ISO 15765 (CAN), 500 kbit/s (needs a RomRaider build with the RH850 protocol)">
-     <module id="ECU-RH850" address="0x000007AA" desc="Engine Control Unit, RH850 (2022+ WRX, 2023+ Ascent and Legacy / Outback XT): UDS on 0x7A2" tester="0x000007A2" fastpoll="false" />
+     <module id="ecu" address="0x000007AA" desc="Engine Control Unit, RH850 (2022+ WRX, 2023+ Ascent and Legacy / Outback XT): UDS on 0x7A2" tester="0x000007A2" fastpoll="false" />
     </transport>
    </transports>
    <ecuparams>
